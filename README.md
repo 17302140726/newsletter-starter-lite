@@ -47,7 +47,7 @@ full newsletter operations kit: campaign scheduling helpers, open/click
 tracking hooks, bounce handling, template themes, and a runbook for your
 first 100 subscribers.
 
-→ **[Newsletter Starter Pro — agentechip.com](https://agentechip.com)**
+→ **[Newsletter Starter Pro — $19 on Gumroad](https://qiliang.gumroad.com/l/gymkud)**
 
 ## License
 
